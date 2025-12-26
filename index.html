@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>HTMXサンプルコード1</title>
+        <script src="https://unpkg.com/htmx.org@1.9.12" integrity="sha384-ujb1lZYygJmzgSwoxRggbCHcjc0rB2XoQrxeTUQyRjrOnlCoYta87iKBWq3EsdM2" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <h1>HTMXサンプルコード1</h1>
+        <div id="data-section1">
+            <p>ボタンを押すとここにデータ表示されます</p>
+        </div>
+        <button hx-get="data.html" hx-trigger="click" hx-target="#data-section1">データを取得</button>
+    </body>
+</html>
